@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Two-Column Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header, nav, section, aside, footer {
+            border: 1px solid black;
+            padding: 20px;
+            margin: 10px;
+        }
+        header { background-color:yellowgreen; }
+        section { background-color: blue; }
+        section { background-color: green; }
+        footer { background-color: honeydew; }
+        .container {
+            display: flex;
+        }
+        section {
+            flex: 3; 
+        }
+        aside {
+            flex: 1; 
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Consoles</h1>
+</header>
+
+<div class="container">
+    <section>
+        <h2>Playstation</h2>
+        <p>We get Playstation exclusive games such as GTA6</p>
+    </section>
+
+    <section>
+        <h2>Xbox</h2>
+        <p>We get Xbox exclusive games such as Halo,Forza Horizon </p>
+    </section>
+</div>
+<footer>
+    <p>Custom PC</p>
+</footer>
+
+</body>
+</html>
